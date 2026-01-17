@@ -1,0 +1,11 @@
+.content {
+  background: linear-gradient(135deg, #6a5af9, #2ec4ff);
+  color: white;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 150px;
+}
